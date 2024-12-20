@@ -41,10 +41,11 @@ Here is an example of HIPO files conatining the AHDC::adc bank.
 
 ![Screenshot from 2024-12-20 13-57-12](https://github.com/user-attachments/assets/965f2c2a-b670-452f-8dbf-d83a5a91972f)
 
-Let explain the indexing. Each column contains information about a sense wire. In the first column, we can see that `sector = 1, layer = 11, component = 45, order = 1`. That means that the hit appears in the 45 -th wire of the layer 1 of the superlayer 1.
+Let's explain the indexing. Each column contains information about a sense wire. In the first column, we can see that `sector = 1, layer = 11, component = 45, order = 1`. That means that the hit appears in the 45 -th wire of the layer 1 of the superlayer 1.
 
 ## From wire identifiers to (x,y,z) coordinates
 
+There is direct link between the `sclo` indexing and the wire position. 
 
  
 
