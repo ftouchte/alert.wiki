@@ -37,7 +37,7 @@ That means that if you are working with HIPO files, you have to deal with the `s
 \mbox{layerID} = 10*\mbox{superlayer} + \mbox{layer}
 ```
 
-Here is an example of HIPO files conatining the AHDC::adc bank.
+Here is an example of HIPO files containing the AHDC::adc bank.
 
 ![Screenshot from 2024-12-20 13-57-12](https://github.com/user-attachments/assets/965f2c2a-b670-452f-8dbf-d83a5a91972f)
 
