@@ -57,17 +57,19 @@ As starting point, I assume we know the `superlayer`, `layer`, `component` ident
 
 2. If the numerotation starts at 1, do minus 1 t go back in a 0-indexing convention.
 
-3. We have : 
-
-```math
-x_1 = - r*sin()
-```
 
 ```cpp
 superlayer = superlayer - 1;
 layer = layer - 1;
 component = component - 1;
 ```
+
+3. We have : 
+```math
+x_1 = - r*sin()
+```
+
+
 
 
 
