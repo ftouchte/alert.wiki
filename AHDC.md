@@ -45,7 +45,7 @@ Let's explain the indexing. Each column contains information about a sense wire.
 
 ## From wire identifiers to (x,y,z) coordinates
 
-There is direct link between the `sclo` indexing and the wire position. 
+There is direct link between the `sclo` indexing and the wire position. All is 
 
  
 
