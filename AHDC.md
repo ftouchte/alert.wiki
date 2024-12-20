@@ -72,7 +72,7 @@ x_1 = - r*sin()
 
 
 
-**TO BE COMPLETED**
+**TO BE COMPLETED...**
 
 
 
@@ -103,7 +103,7 @@ double z = midpoint.z();
 ```
 
 
-**TO BE COMPLETED**
+**TO BE COMPLETED...**
 
 
  
