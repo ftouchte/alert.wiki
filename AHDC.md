@@ -45,7 +45,13 @@ Let's explain the indexing. Each column contains information about a sense wire.
 
 ## From wire identifiers to (x,y,z) coordinates
 
-There is direct link between the `sclo` indexing and the wire position. All is 
+There is a direct link between the `sclo` indexing and the wire position. 
+
+One can retrieve this link by hand or using methods available in the coatjava library.
+
+### By hand
+
+
 
  
 
