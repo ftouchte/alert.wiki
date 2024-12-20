@@ -23,6 +23,30 @@ Conforming to the CLAS convention, the AHDC is composed of :
 
 **It is important to note that the numerotation starts at 1**. Each line contains information about a particular layer.
 
+## Detector indexing and hipo files
+
+They are two type of detector indexing :
+
+- `csc` = crate, slot, channel (currently in EVIO only)
+
+- `slco` = sector, layer, component, order (**currently in HIPO only**)
+
+That means that if you are working with HIPO files, you have to deal with the `slco` indexing convention. At this stage, one could ask where is encoded the AHDC superlayer concept. The geometry service uses this convention : 
+
+```math
+\mbox{layerID} = 10*\mbox{superlayer} + \mbox{layer}
+```
+
+Here is an example of HIPO files conatining the AHDC::adc bank.
+
+![Screenshot from 2024-12-20 13-57-12](https://github.com/user-attachments/assets/965f2c2a-b670-452f-8dbf-d83a5a91972f)
+
+Let explain the indexing. Each column contains information about a sense wire. In the first column, we can see that `sector = 1, layer = 11, component = 45, order = 1`. That means that the hit appears in the 45 -th wire of the layer 1 of the superlayer 1.
+
+## From wire identifiers to (x,y,z) coordinates
+
+
+ 
 
 
 
