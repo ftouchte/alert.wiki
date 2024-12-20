@@ -51,6 +51,57 @@ One can retrieve this link by hand or using methods available in the coatjava li
 
 ### By hand
 
+As starting point, I assume we know the `superlayer`, `layer`, `component` identifiers. 
+
+1. A wire is characterised by two end points, let's say `p1` and `p2` with coordinates (x1,y1,z1) and (x2,y2,z2). `p1` is located in the "back" face of the detector, where the electronics are connected. If the geometric range of the detector goes from `z = -150 mm` to `z = +150` mm, we have `z1 = -150 mm` and `z2 = 150 mm`. We retrieve the radius of the layer from the table defined previously and store it in the variable `rlayer`.
+
+2. If the numerotation starts at 1, do minus 1 t go back in a 0-indexing convention.
+
+3. We have : 
+
+```math
+x_1 = - r*sin()
+```
+
+```cpp
+superlayer = superlayer - 1;
+layer = layer - 1;
+component = component - 1;
+```
+
+
+
+
+
+
+
+
+### Using coatjava
+
+1. Let's suppose, we read the AHDC::adc bank. Then we store the wire identifier in the variables `layer`, `component`. I assume you have the correct version of geometry where the numerotation starts at 1.
+
+```java
+int sector       = bank.getByte("sector", loop);
+int layer        = bank.getByte("layer", loop);
+int component    = bank.getShort("component", loop);
+int order        = bank.getByte("order", loop);
+
+// 
+int sectorId = sector;
+int superlayerId = layer/10;
+int layerId = layer - superlayerId*10;
+int componentId = component;
+
+// when using the getter methods, numerotations start at 0 !!!
+Point3D midpoint = ahdc.getSector(sectorId-1).getSuperlayer(superlayerId-1).getLayer(layerId-1).getComponent(componentId-1).getMidpoint();
+double x = midpoint.x()
+double y = midpoint.y()
+double z = midpoint.z();
+
+```
+
+
+
 
 
  
